@@ -1,4 +1,46 @@
-<p align="left">👋 Hello there! I'm Bruno Fasani<br><br>Welcome to my little corner of the internet, where code meets curiosity 🌱<br><br>I'm engineering student and .NET developer with a passion for building solid systems, clean code, and learning one `.cs` file at a time. Currently diving deep into the world of C#, .NET, and everything in between.<br><br>-----------------------------------------<br> ⚙️ What I'm working on:<br>- Building Fullstack projects with HTML,CSS Javascript and .NET core<br>- Learning how to write tests that *actually* make sense (hello, xUnit!)<br>- Exploring UI, APIs, databases, and clean architecture<br>- Debugging like a detective 🕵️‍♀️<br><br>----------------------------------------<br>🚀 Goals:<br>- Land my first junior dev job<br>- Write code that future me will thank me for<br>- Never stop learning (or at least, not on purpose)<br><br>----------------------------------------<br><br> 📚 Tech Stack in Progress:<br>- 💻 HTML,CSS & Javascript<br>- ⚛ React <br>- 🔐 JWT<br>- 🧪 xUnit <br>- ☁ Azure & AWS<br>- 🐳 Docker and Kubernets<br>- 🐧 Linux<br>- 🧠 Clean Arch and Design Patterns<br><br>---------------------------------------<br><br>Thanks for stopping by 💜</p>
+# 👋 Hi, I'm Bruno Fasani
+
+### Engineering student · .NET developer · Motorsport enthusiast
+
+Welcome to my corner of GitHub, where **software engineering meets the speed and precision of motorsport**. 🏁
+
+I’m an engineering student and .NET developer who enjoys building reliable systems, writing clean code, and learning something new with every project. I’m currently focusing on **C#, .NET, and full-stack development**—one line of code, and one lap, at a time.
+
+Like a well-engineered race car, good software depends on many parts working together: thoughtful design, reliable components, careful testing, and continuous improvement. That mindset is what I bring to the projects I build and the skills I’m developing.
+
+---
+
+## 🔧 What I'm working on
+
+- Building full-stack projects with **HTML, CSS, JavaScript, and .NET**
+- Learning to write useful, maintainable tests with **xUnit**
+- Exploring **user interfaces, APIs, databases, and clean architecture**
+- Improving my debugging skills—finding the issue is its own kind of pit stop 🕵️
+
+## 🏎️ What motorsport inspires in my code
+
+- **Precision:** small details can make a big difference.
+- **Reliability:** systems need to perform when it matters.
+- **Iteration:** every test and adjustment is a chance to improve.
+- **Teamwork:** great results come from people and components working together.
+
+## 🧰 Tech I'm learning and using
+
+- **Languages & web:** C#, HTML, CSS, JavaScript
+- **Frameworks & libraries:** .NET, React
+- **Testing & security:** xUnit, JWT
+- **Cloud & infrastructure:** Azure, AWS, Docker, Kubernetes
+- **Foundations:** Linux, clean architecture, design patterns
+
+## 🎯 My goals
+
+- Start my career as a **junior developer**
+- Build projects that are useful, well-structured, and easy to maintain
+- Keep learning and improving—on and off the track
+
+---
+
+Thanks for stopping by. Feel free to explore my projects and follow along as I keep building, learning, and chasing the next improvement. 💜🏁
 
 ###
 
